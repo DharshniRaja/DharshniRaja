@@ -45,31 +45,31 @@ public class DharshniRaja {
     }
 }
 
----
 
 ## 🛠️ Tech Stack
 
 ### 👨‍💻 Programming Languages
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=java,js" />
 </p>
 
 ### 🎨 Frontend Development
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,react,bootstrap" />
 </p>
 
 ### ⚙️ Backend Development
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express,spring" />
 </p>
 
 ### 🗄️ Database
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
 
 ### 🔧 Tools & Platforms
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,aws" />
 </p>
+
