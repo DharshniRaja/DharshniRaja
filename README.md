@@ -84,23 +84,6 @@ public class DharshniRaja {
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharshniraja&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
 
-
----
-
-## 🔥 GitHub Streak Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=dharshniraja&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 📈 Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dharshniraja&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
 ---
 
 ## 💼 Work Experience
