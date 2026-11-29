@@ -106,63 +106,28 @@ public class DharshniRaja {
 
 ## 💼 Work Experience
 
-### 🏢 CodSoft — Web Development Intern
-- Worked on frontend development using HTML, CSS and JavaScript.
-- Practiced programming fundamentals and problem-solving.
+🏢 **Codec Technologies** — Java Developer Intern  |  Oct 2025 – Jan 2026  |  Remote
 
-### 🏢 Nexus Info — Web Development Intern
-- Developed portfolio, weather application and calculator projects.
+☁️ **Skylena** — Cloud Computing Intern  |  2026  |  On-site, Coimbatore
 
-### ☁️ Skylena — Cloud Computing Intern
-- Gained practical exposure to AWS services.
-- Worked with EC2, S3, AMI, VPC and Docker.
+💻 **CodSoft** — Web Development Intern  |  Jul 2025 – Oct 2025  |  Remote
 
-### 💻 Codec Technologies — Java Development Intern
-- Developed Google Forms Clone and URL Shortener projects.
-- Worked with Java, Spring Boot, MySQL and REST APIs.
+🌐 **Nexus Info** — Web Development Intern  |  Date not specified  |  Online
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🍔 FoodieHub – Food Ordering Application
-**Tech Stack:** React.js · Node.js · Express.js · MongoDB
-
-- Full-stack food ordering application.
-- User authentication and restaurant browsing.
-- Cart management and order processing.
-- Payment and order management features.
-
-### 📋 TaskFlow – Task Management System
-**Tech Stack:** React.js · Node.js · Express.js · MongoDB
-
-- Admin and employee role-based authentication.
-- JWT-based authorization.
-- Task assignment and management.
-- Email notifications.
-
-### ✈️ WanderWise – AI Travel Planner
-**Tech Stack:** MERN Stack · Gemini API
-
-- AI-powered travel planning application.
-- Generates personalized travel recommendations.
-
-### 🎓 Student Leave Management System
-**Tech Stack:** React.js · Java · Spring Boot · MongoDB
-
-- Student and advisor management.
-- Leave request and approval workflow.
-- Attendance tracking.
-
-### 🔗 URL Shortener
-**Tech Stack:** Java · Spring Boot · MySQL · REST API
-
-- Converts long URLs into short URLs.
-- REST API-based URL management.
-
+| 📁 Project | 🛠️ Tech Stack | ✨ Highlights |
+|---|---|---|
+| **FoodieHub – Food Ordering Application** | React · Node.js · Express · MongoDB | Authentication, restaurant browsing, cart, orders and payment management |
+| **TaskFlow – Task Management System** | MERN Stack · JWT | Admin and employee roles, task assignment and email notifications |
+| **WanderWise – AI Travel Planner** | MERN Stack · Gemini API | AI-powered personalized travel planning |
+| **Student Leave Management System** | React · Java · Spring Boot · MongoDB | Student management, leave approval and attendance tracking |
+| **SupportMemory – AI Chatbot** | MERN Stack | AI-powered conversational application |
+| **URL Shortener** | Java · Spring Boot · MySQL | Short URL generation and REST API integration |
 
 ---
-
 ## 🎓 Education
 
 | Degree | Institution | Year | CGPA |
@@ -203,18 +168,13 @@ public class DharshniRaja {
 
 ---
 
-## 🏆 Achievements & Accomplishments
+## 🏆 Achievements
 
-- 🥇 **1st Prize – Paper Presentation**  
-  Hindusthan College of Technology
-
-- 📺 **Pitch It – Vijay TV Show**  
-  Presented an IoT-based real-world project.
-
-- 💻 **200+ DSA Problems Solved**  
-  Solved 200+ coding problems on LeetCode using Java.
-
-
+| 🏆 | Achievement | Details |
+|---|---|---|
+| 🥇 | **1st Prize – Paper Presentation** | Hindusthan College of Technology |
+| 📺 | **Pitch It – Vijay TV Show** | Presented an IoT-based real-world project |
+| 💻 | **200+ DSA Problems Solved** | LeetCode – Java and Data Structures & Algorithms |
 
 ---
 
