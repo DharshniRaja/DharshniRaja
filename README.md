@@ -40,10 +40,11 @@ public class DharshniRaja {
     private final String funFact =
         "I love building real-world applications! 💻";
 
-    public String motto() {
+        public String motto() {
         return "Build. Learn. Solve. Innovate.";
     }
 }
+```
 
 
 ## 🛠️ Tech Stack
