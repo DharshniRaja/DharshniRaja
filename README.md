@@ -46,17 +46,16 @@ public class DharshniRaja {
 }
 ```
 
-
 ## 🛠️ Tech Stack
 
-### 👨‍💻 Programming Languages
+### 💻 Programming Languages
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,js" />
 </p>
 
 ### 🎨 Frontend Development
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,react" />
 </p>
 
 ### ⚙️ Backend Development
@@ -71,9 +70,8 @@ public class DharshniRaja {
 
 ### 🔧 Tools & Platforms
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,aws" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,aws" />
 </p>
-
 
 ---
 
