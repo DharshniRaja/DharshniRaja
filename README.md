@@ -6,3 +6,41 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi+there!+I'm+Dharshni+Raja;Java+Developer;MERN+Stack+Developer;Full+Stack+Developer;Building+Real-World+Applications" alt="Typing SVG" />
 </p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dharshniraja&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+```java
+public class DharshniRaja {
+
+    private final String name = "Dharshni Raja";
+    private final String location = "Tiruppur, India";
+    private final String degree =
+        "B.Tech Information Technology – Erode Sengunthar Engineering College";
+    private final String cgpa = "8.6 / 10.0";
+
+    private final String[] stack = {
+        "Java", "JavaScript", "React.js",
+        "Node.js", "Express.js", "MongoDB",
+        "MySQL", "Spring Boot", "REST APIs"
+    };
+
+    private final String[] currentlyLearning = {
+        "Advanced DSA",
+        "Backend Development",
+        "System Design",
+        "Full Stack Development"
+    };
+
+    private final String funFact =
+        "I love building real-world applications! 💻";
+
+    public String motto() {
+        return "Build. Learn. Solve. Innovate.";
+    }
+}
